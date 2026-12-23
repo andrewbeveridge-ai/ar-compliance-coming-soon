@@ -240,6 +240,7 @@ details.svc[open] > summary::after { content:"\2013"; }
 @media(min-width:761px) and (max-width:1000px){ .site-nav { gap:.75rem; } .site-nav a { font-size:.8rem; letter-spacing:.02em; } }
 .crumb { font-size:.9rem; margin-bottom:1rem; color:#5d6874; }
 .crumb a { color:var(--navy); }
+.fine { max-width:900px; color:#5d6874; font-size:.88rem; line-height:1.6; margin-top:1.2rem; }
 .byline { color:#5d6874; font-size:.92rem; margin:-.4rem 0 1.4rem; }
 .guide { max-width:900px; }
 .guide h2 { font-size:clamp(1.4rem,3.4vw,1.8rem); margin:2.4rem 0 .7rem; }
