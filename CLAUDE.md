@@ -6,10 +6,12 @@ compliance testing. Hosted on Netlify (publish root `.`, auto-deploys on push to
 
 ## Structure (multi-page static, no build step)
 - `index.html` (Home) · `services.html` · `certifications.html` · `portal.html` ·
-  `about.html` · `contact.html`
+  `about.html` · `contact.html` · `legal.html`
+- Resources: `resources.html` (hub) plus guides and articles as flat root pages listed in `sitemap.xml`.
+  Articles are added, never swapped out. Every regulatory claim is checked against the rule text and approved by Andrew first.
 - `style.<hash>.css` — one shared stylesheet linked by every page (content-hash fingerprinted; see "Cached assets" below).
 - Shared header/nav + navy footer band are copied byte-identical into each page
-  (no server includes). `resources.html` nav slot is reserved as an HTML comment.
+  (no server includes).
 - `favicon.<hash>.svg`, `og-image.<hash>.png` (both content-hash fingerprinted), `robots.txt` (allow-all), `sitemap.xml`.
 
 ## DO NOT TOUCH
